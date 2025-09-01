@@ -17,5 +17,5 @@ make build
 Run the binary:
 
 ```bash
-./bin/api/main
+./bin/chat/main
 ```
